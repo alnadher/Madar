@@ -1,0 +1,25 @@
+Madar — Spatial Notes (مدار)
+Copyright (c) 2026 Alnadhar. All Rights Reserved.
+
+FREEWARE / NON-COMMERCIAL COMMUNITY LICENSE
+
+1. Free Use:
+   You are granted a free, non-exclusive license to download and use Madar
+   (Windows Desktop & Android Mobile editions) for personal, educational,
+   and non-commercial purposes.
+
+2. Intellectual Property & Attribution:
+   All rights to the name "Madar" (مدار), visual design, concept, and source
+   code remain the exclusive property of Alnadhar. You may not remove or alter
+   any copyright notices, branding, or attribution.
+
+3. Restrictions:
+   You may NOT sell, rebrand, redistribute commercially, or incorporate this
+   software or its source code into a commercial product without prior written
+   permission from Alnadhar.
+
+4. Disclaimer:
+   This software is provided "as is", without warranty of any kind.
+
+Support / Contact:
+https://ko-fi.com/alnadhar
