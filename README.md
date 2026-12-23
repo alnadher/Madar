@@ -5,10 +5,14 @@
 **مساحة عمل مكانية محلية بالكامل (100% Local-First) لنظام ويندوز والأندرويد**  
 **100% Local-First Spatial Notes, App-Aware Desktop Widgets & Daily Notes App**
 
+[![Status](https://img.shields.io/badge/Status-Active%20Development%20(Beta)-f59e0b?style=for-the-badge)](#)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20%7C%20Android-6366f1?style=for-the-badge)](#)
 [![Offline](https://img.shields.io/badge/Offline-100%25%20Local--First-10b981?style=for-the-badge)](#)
 [![Languages](https://img.shields.io/badge/Languages-العربية%20%7C%20English-38bdf8?style=for-the-badge)](#)
 [![Support](https://img.shields.io/badge/Support%20my%20Tea%20Addiction-Ko--fi%20♥-f43f5e?style=for-the-badge)](https://ko-fi.com/alnadhar)
+
+> 🚧 **ملاحظة / Note:** التطبيق لا يزال في **مرحلة التطوير المستمر (Beta)** — يتم تحسين الميزات وإضافة تحديثات جديدة باستمرار. نرحّب بملاحظاتكم واقتراحاتكم!  
+> *Madar is currently in **active development (Beta)** — features are continuously refined and expanded.*
 
 </div>
 
